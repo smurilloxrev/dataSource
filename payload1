@@ -1,0 +1,21 @@
+{
+	"data": {
+		"id": 43275,
+		"requester": "Someone",
+		"requestDate": "2018-05-08T00:00:00",
+		"deliveryDate": "2018-05-16T00:00:00",
+		"species": "Rat",
+		"tissueType": "Hippocampus",
+		"plateAmount": 2,
+		"wellAmount": 60,
+		"cellsPerWell": 25000,
+		"containerType": "Plate",
+		"plateType": "96 well µclear\r\n",
+		"plateLayoutRows": 6,
+		"plateLayoutCols": 10,
+		"project": "My Project",
+		"comment": "Some comment",
+		"operator": "OPERATOR",
+		"status": "Completed"
+	}
+}
